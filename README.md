@@ -1,6 +1,6 @@
 # About
 
-TiDB 社区电子书 [tidb.net/book](https://tidb.net/book)
+TiDB 社区电子书 https://book.tidb.io
 
 ## License
 
